@@ -6,3 +6,5 @@
 - OCPU count: 4
 - Network bandwidth (Gbps): 4
 - Memory (GB): 24
+
+Для доступа к виртуальной машине необходимо сгенерировать ssh-ключ и скинуть его devops инженеру
